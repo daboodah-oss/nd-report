@@ -1,7 +1,7 @@
 {
  "rb": {
   "latest": {
-   "data_through": "2026-11-24",
+   "data_through": "2026-11-27",
    "boards": {
     "yds": {
      "label": "Rushing yards",
@@ -17,41 +17,41 @@
       },
       {
        "rank": 2,
+       "name": "Messiah Burch",
+       "team": "Buffalo",
+       "g": 12,
+       "value": 1440.0
+      },
+      {
+       "rank": 3,
        "name": "Nate Sheppard",
        "team": "Duke",
        "g": 11,
        "value": 1436.0
       },
       {
-       "rank": 3,
+       "rank": 4,
        "name": "Jackson Gutierrez",
        "team": "Navy",
        "g": 10,
        "value": 1405.0
       },
       {
-       "rank": 4,
+       "rank": 5,
        "name": "Torrance Burgess Jr.",
        "team": "Texas St",
        "g": 11,
        "value": 1371.0
-      },
-      {
-       "rank": 5,
-       "name": "Jahiem White",
-       "team": "North Texas",
-       "g": 11,
-       "value": 1366.0
       }
      ],
      "players": {
       "Jonaz Walton": {
-       "rank": 68,
+       "rank": 70,
        "value": 704.0,
        "g": 10
       },
       "Nolan James, Jr.": {
-       "rank": 57,
+       "rank": 62,
        "value": 742.0,
        "g": 11
       }
@@ -92,24 +92,17 @@
       },
       {
        "rank": 5,
-       "name": "Jahiem White",
-       "team": "North Texas",
-       "g": 11,
-       "value": 16.0
+       "name": "Jaylin Carter",
+       "team": "Memphis",
+       "g": 12,
+       "value": 17.0
       },
       {
        "rank": 5,
        "name": "Jadan Baugh",
        "team": "Florida",
-       "g": 11,
-       "value": 16.0
-      },
-      {
-       "rank": 5,
-       "name": "A'Marion Peterson",
-       "team": "UTSA",
-       "g": 11,
-       "value": 16.0
+       "g": 12,
+       "value": 17.0
       }
      ],
      "players": {
@@ -163,12 +156,12 @@
      ],
      "players": {
       "Jonaz Walton": {
-       "rank": 27,
+       "rank": 26,
        "value": 6.58,
        "g": 10
       },
       "Nolan James, Jr.": {
-       "rank": 94,
+       "rank": 92,
        "value": 5.5,
        "g": 11
       }
@@ -222,7 +215,7 @@
        "g": 10
       },
       "Nolan James, Jr.": {
-       "rank": 65,
+       "rank": 66,
        "value": 67.45,
        "g": 11
       }
@@ -233,7 +226,7 @@
     "Jonaz Walton",
     "Nolan James, Jr."
    ],
-   "retrieved_at": "2026-11-26T03:06+00:00"
+   "retrieved_at": "2026-11-29T00:51+00:00"
   },
   "rank_history": [
    {
@@ -339,19 +332,19 @@
     }
    },
    {
-    "through": "2026-11-24",
+    "through": "2026-11-27",
     "ranks": {
      "Jonaz Walton": {
-      "yds": 68,
+      "yds": 70,
       "td": null,
-      "ypc": 27,
+      "ypc": 26,
       "ypg": 57
      },
      "Nolan James, Jr.": {
-      "yds": 57,
+      "yds": 62,
       "td": 19,
-      "ypc": 94,
-      "ypg": 65
+      "ypc": 92,
+      "ypg": 66
      }
     }
    }
@@ -359,7 +352,7 @@
  },
  "wr": {
   "latest": {
-   "data_through": "2026-11-24",
+   "data_through": "2026-11-27",
    "boards": {
     "rec": {
      "label": "Receptions",
@@ -381,30 +374,30 @@
        "value": 88.0
       },
       {
-       "rank": 3,
+       "rank": 2,
+       "name": "Carson Clark",
+       "team": "San Jose State",
+       "g": 13,
+       "value": 88.0
+      },
+      {
+       "rank": 4,
        "name": "Jeremiah Smith",
        "team": "Ohio State",
        "g": 11,
        "value": 86.0
       },
       {
-       "rank": 3,
+       "rank": 4,
        "name": "DeAree Rogers",
        "team": "N Illinois",
        "g": 11,
        "value": 86.0
-      },
-      {
-       "rank": 5,
-       "name": "Gavin Freeman",
-       "team": "Baylor",
-       "g": 11,
-       "value": 81.0
       }
      ],
      "players": {
       "Jordan Faison": {
-       "rank": 52,
+       "rank": 57,
        "value": 56.0,
        "g": 11
       }
@@ -453,12 +446,12 @@
      ],
      "players": {
       "Jordan Faison": {
-       "rank": 57,
+       "rank": 62,
        "value": 724.0,
        "g": 11
       },
       "Micah Gilbert": {
-       "rank": 69,
+       "rank": 72,
        "value": 672.0,
        "g": 11
       }
@@ -507,12 +500,12 @@
      ],
      "players": {
       "Jordan Faison": {
-       "rank": 40,
+       "rank": 43,
        "value": 7.0,
        "g": 11
       },
       "Micah Gilbert": {
-       "rank": 51,
+       "rank": 53,
        "value": 6.0,
        "g": 11
       }
@@ -561,7 +554,7 @@
      ],
      "players": {
       "Micah Gilbert": {
-       "rank": 48,
+       "rank": 49,
        "value": 16.39,
        "g": 11
       }
@@ -610,7 +603,7 @@
      ],
      "players": {
       "Jordan Faison": {
-       "rank": 56,
+       "rank": 58,
        "value": 65.8,
        "g": 11
       },
@@ -626,7 +619,7 @@
     "Jordan Faison",
     "Micah Gilbert"
    ],
-   "retrieved_at": "2026-11-26T03:06+00:00"
+   "retrieved_at": "2026-11-29T00:51+00:00"
   },
   "rank_history": [
    {
@@ -744,20 +737,20 @@
     }
    },
    {
-    "through": "2026-11-24",
+    "through": "2026-11-27",
     "ranks": {
      "Jordan Faison": {
-      "rec": 52,
-      "yds": 57,
-      "td": 40,
+      "rec": 57,
+      "yds": 62,
+      "td": 43,
       "ypr": null,
-      "ypg": 56
+      "ypg": 58
      },
      "Micah Gilbert": {
       "rec": null,
-      "yds": 69,
-      "td": 51,
-      "ypr": 48,
+      "yds": 72,
+      "td": 53,
+      "ypr": 49,
       "ypg": 68
      }
     }

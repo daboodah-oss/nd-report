@@ -1,13 +1,6 @@
 {
  "schema_version": 1,
- "next_game": {
-  "date": "2026-11-28",
-  "opp": "Syracuse",
-  "site": "A",
-  "source_url": "https://cfbstats.com/2026/team/513/index.html",
-  "kickoff": "2026-11-28T12:00-05:00",
-  "tv": "ABC"
- },
+ "next_game": null,
  "opp_pass_defense": {
   "method": "Opponent's national rank in passing yards allowed per game (cfbstats.com, FBS). 2025 opponents use final 2025 ranks. 2026 opponents use the current 2026 rank, which moves every week.",
   "2024": {
@@ -50,19 +43,19 @@
    "source_url": "https://cfbstats.com/2025/leader/national/team/defense/split01/category02/sort01.html"
   },
   "2026": {
-   "through": "2026-11-24",
+   "through": "2026-11-27",
    "ranks": {
-    "Wisconsin": 20,
-    "Rice": 60,
-    "Michigan State": 61,
-    "Purdue": 97,
+    "Wisconsin": 16,
+    "Rice": 59,
+    "Michigan State": 60,
+    "Purdue": 98,
     "North Carolina": 93,
     "Stanford": 128,
-    "BYU": 41,
+    "BYU": 40,
     "Navy": 114,
-    "Boston College": 67,
-    "SMU": 63,
-    "Syracuse": 65
+    "Boston College": 65,
+    "SMU": 62,
+    "Syracuse": 63
    },
    "source_url": "https://cfbstats.com/2026/leader/national/team/defense/split01/category02/sort01.html"
   }
@@ -755,8 +748,25 @@
     "rush_yds": 5,
     "rush_td": 0,
     "sacks": 1
+   },
+   {
+    "date": "2026-11-28",
+    "espn_event": "401858314",
+    "opp": "Syracuse",
+    "site": "A",
+    "level": "FBS",
+    "result": "W 52-17",
+    "cmp": 15,
+    "att": 23,
+    "yds": 269,
+    "td": 3,
+    "int": 1,
+    "rush_att": 2,
+    "rush_yds": 13,
+    "rush_td": 1,
+    "sacks": 0
    }
   ],
-  "retrieved_at": "2026-11-22T05:45+00:00"
+  "retrieved_at": "2026-11-29T00:51+00:00"
  }
 }

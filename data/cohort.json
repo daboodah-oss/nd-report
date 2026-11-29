@@ -172,6 +172,21 @@
      "rec": 6,
      "rec_yds": 165,
      "rec_td": 2
+    },
+    {
+     "date": "2026-11-28",
+     "opp": "Michigan Wolverines",
+     "result": "W 45-0",
+     "cmp": 0,
+     "att": 0,
+     "yds": 0,
+     "td": 0,
+     "int": 0,
+     "rush_yds": 0,
+     "rush_td": 0,
+     "rec": 8,
+     "rec_yds": 90,
+     "rec_td": 3
     }
    ]
   },
@@ -342,6 +357,21 @@
      "int": 0,
      "rush_yds": 62,
      "rush_td": 2,
+     "rec": 0,
+     "rec_yds": 0,
+     "rec_td": 0
+    },
+    {
+     "date": "2026-11-27",
+     "opp": "West Virginia Mountaineers",
+     "result": "W 52-28",
+     "cmp": 17,
+     "att": 21,
+     "yds": 393,
+     "td": 5,
+     "int": 0,
+     "rush_yds": 29,
+     "rush_td": 0,
      "rec": 0,
      "rec_yds": 0,
      "rec_td": 0
@@ -518,6 +548,21 @@
      "rec": 0,
      "rec_yds": 0,
      "rec_td": 0
+    },
+    {
+     "date": "2026-11-28",
+     "opp": "Boston College Eagles",
+     "result": "W 45-11",
+     "cmp": 29,
+     "att": 40,
+     "yds": 431,
+     "td": 5,
+     "int": 0,
+     "rush_yds": -4,
+     "rush_td": 0,
+     "rec": 0,
+     "rec_yds": 0,
+     "rec_td": 0
     }
    ]
   },
@@ -680,5 +725,5 @@
    ]
   }
  ],
- "retrieved_at": "2026-11-26T03:06+00:00"
+ "retrieved_at": "2026-11-29T00:51+00:00"
 }

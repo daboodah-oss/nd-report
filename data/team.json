@@ -2511,12 +2511,152 @@
          "td": 0
         }
        ]
+      },
+      {
+       "event": "401858314",
+       "date": "2026-11-28",
+       "opp": "Syracuse",
+       "opp_id": "183",
+       "site": "A",
+       "pf": 52,
+       "pa": 17,
+       "result": "W 52-17",
+       "total_yds": 520,
+       "rush_yds": 227,
+       "pass_yds": 293,
+       "to_lost": 1,
+       "to_gained": 4,
+       "third_conv": 6,
+       "third_att": 9,
+       "rush": [
+        {
+         "id": "5079742",
+         "name": "Aneyas Williams",
+         "n": 7,
+         "yds": 58,
+         "td": 0
+        },
+        {
+         "id": "5210543",
+         "name": "Ian Premer",
+         "n": 1,
+         "yds": 52,
+         "td": 0
+        },
+        {
+         "id": "5189515",
+         "name": "Nolan James Jr.",
+         "n": 10,
+         "yds": 45,
+         "td": 1
+        },
+        {
+         "id": "5159087",
+         "name": "Jonaz Walton",
+         "n": 6,
+         "yds": 35,
+         "td": 1
+        },
+        {
+         "id": "5106301",
+         "name": "Kedren Young",
+         "n": 4,
+         "yds": 21,
+         "td": 0
+        },
+        {
+         "id": "5079369",
+         "name": "CJ Carr",
+         "n": 2,
+         "yds": 13,
+         "td": 1
+        },
+        {
+         "id": "5159115",
+         "name": "Noah Grubbs",
+         "n": 2,
+         "yds": 5,
+         "td": 0
+        }
+       ],
+       "rec": [
+        {
+         "id": "5150424",
+         "name": "Jordan Faison",
+         "n": 6,
+         "yds": 112,
+         "td": 1
+        },
+        {
+         "id": "5079444",
+         "name": "Mylan Graham",
+         "n": 2,
+         "yds": 58,
+         "td": 0
+        },
+        {
+         "id": "5164349",
+         "name": "Jerome Bettis Jr.",
+         "n": 2,
+         "yds": 29,
+         "td": 0
+        },
+        {
+         "id": "5198104",
+         "name": "Elijah Burress",
+         "n": 1,
+         "yds": 25,
+         "td": 1
+        },
+        {
+         "id": "5189515",
+         "name": "Nolan James Jr.",
+         "n": 1,
+         "yds": 22,
+         "td": 1
+        },
+        {
+         "id": "5245466",
+         "name": "Bubba Frazier",
+         "n": 1,
+         "yds": 17,
+         "td": 0
+        },
+        {
+         "id": "5079475",
+         "name": "Micah Gilbert",
+         "n": 1,
+         "yds": 8,
+         "td": 0
+        },
+        {
+         "id": "5218507",
+         "name": "Matt Jeffery",
+         "n": 1,
+         "yds": 8,
+         "td": 0
+        },
+        {
+         "id": "5159087",
+         "name": "Jonaz Walton",
+         "n": 1,
+         "yds": 7,
+         "td": 0
+        },
+        {
+         "id": "5271466",
+         "name": "Devin Fitzgerald",
+         "n": 1,
+         "yds": 7,
+         "td": 0
+        }
+       ]
       }
      ],
      "complete": false,
-     "retrieved_at": "2026-11-26T03:06+00:00",
-     "check": "cfbstats season totals matched through 2026-11-24",
-     "cfbstats_url": "https://cfbstats.com/2026/team/513/index.html"
+     "retrieved_at": "2026-11-29T00:51+00:00",
+     "check": "not cross-checked yet: cfbstats has 11 games through 2026-11-27, ESPN 12",
+     "cfbstats_url": null
     },
     "2024": {
      "games": [
@@ -4609,12 +4749,29 @@
        "to_gained": 1,
        "third_conv": 4,
        "third_att": 9
+      },
+      {
+       "event": "401856760",
+       "date": "2026-11-28",
+       "opp": "Georgia Tech",
+       "opp_id": "59",
+       "site": "H",
+       "pf": 63,
+       "pa": 0,
+       "result": "W 63-0",
+       "total_yds": 600,
+       "rush_yds": 273,
+       "pass_yds": 327,
+       "to_lost": 0,
+       "to_gained": 1,
+       "third_conv": 10,
+       "third_att": 12
       }
      ],
      "complete": false,
-     "retrieved_at": "2026-11-26T03:06+00:00",
-     "check": "cfbstats season totals matched through 2026-11-24",
-     "cfbstats_url": "https://cfbstats.com/2026/team/257/index.html"
+     "retrieved_at": "2026-11-29T00:51+00:00",
+     "check": "not cross-checked yet: cfbstats has 11 games through 2026-11-27, ESPN 12",
+     "cfbstats_url": null
     }
    }
   },
@@ -4809,12 +4966,29 @@
        "to_gained": 0,
        "third_conv": 9,
        "third_att": 14
+      },
+      {
+       "event": "401858311",
+       "date": "2026-11-28",
+       "opp": "Boston College",
+       "opp_id": "103",
+       "site": "H",
+       "pf": 45,
+       "pa": 11,
+       "result": "W 45-11",
+       "total_yds": 533,
+       "rush_yds": 102,
+       "pass_yds": 431,
+       "to_lost": 1,
+       "to_gained": 2,
+       "third_conv": 7,
+       "third_att": 13
       }
      ],
      "complete": false,
-     "retrieved_at": "2026-11-26T03:06+00:00",
-     "check": "cfbstats season totals matched through 2026-11-24, except passing yards 3,558 in ESPN box scores vs 3,551 on cfbstats; total yards 5,584 in ESPN box scores vs 5,577 on cfbstats",
-     "cfbstats_url": "https://cfbstats.com/2026/team/415/index.html"
+     "retrieved_at": "2026-11-29T00:51+00:00",
+     "check": "not cross-checked yet: cfbstats has 11 games through 2026-11-27, ESPN 12",
+     "cfbstats_url": null
     }
    }
   },
@@ -5175,11 +5349,28 @@
        "to_gained": 2,
        "third_conv": 6,
        "third_att": 11
+      },
+      {
+       "event": "401856756",
+       "date": "2026-11-27",
+       "opp": "Texas A&M",
+       "opp_id": "245",
+       "site": "A",
+       "pf": 16,
+       "pa": 6,
+       "result": "W 16-6",
+       "total_yds": 242,
+       "rush_yds": 99,
+       "pass_yds": 143,
+       "to_lost": 1,
+       "to_gained": 2,
+       "third_conv": 6,
+       "third_att": 17
       }
      ],
      "complete": false,
-     "retrieved_at": "2026-11-26T03:06+00:00",
-     "check": "cfbstats season totals matched through 2026-11-24",
+     "retrieved_at": "2026-11-29T00:51+00:00",
+     "check": "cfbstats season totals matched through 2026-11-27",
      "cfbstats_url": "https://cfbstats.com/2026/team/703/index.html"
     }
    }
@@ -5239,6 +5430,6 @@
    }
   ],
   "source_url": "https://www.espn.com/college-football/rankings",
-  "retrieved_at": "2026-11-26T03:06+00:00"
+  "retrieved_at": "2026-11-29T00:51+00:00"
  }
 }
