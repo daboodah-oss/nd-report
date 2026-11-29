@@ -2,6 +2,14 @@ Traceback (most recent call last):
   File "/home/runner/work/nd-report/nd-report/collect.py", line 85, in run
     out = fn(*a, **k)
           ^^^^^^^^^^^
+  File "/home/runner/work/nd-report/nd-report/collect.py", line 388, in heisman
+    if len(odds) < 8: raise ValueError(f"only {len(odds)} odds rows read from BetMGM")
+                      ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+ValueError: only 7 odds rows read from BetMGM
+Traceback (most recent call last):
+  File "/home/runner/work/nd-report/nd-report/collect.py", line 85, in run
+    out = fn(*a, **k)
+          ^^^^^^^^^^^
   File "/home/runner/work/nd-report/nd-report/collect_tabs.py", line 338, in <lambda>
     C.section("team")(lambda: team_seasons(C, U))()
                               ^^^^^^^^^^^^^^^^^^
@@ -9,36 +17,32 @@ Traceback (most recent call last):
     if failed: raise ValueError("team seasons not stored: " + "; ".join(failed))
                ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
 ValueError: team seasons not stored: Utah 2026 (refused)
-[schedule] 2026: 12 games, 11 played
+[schedule] 2026: 12 games, 12 played
 [schedule] ESPN finals seen: 12, latest 2026-11-28 W 52-17
-[schedule] 2026-11-28 Syracuse: final from ESPN (W 52-17)
-quick check: new final 2026-11-28 Syracuse W 52-17
-ADDED Carr ’26 game 12: Syracuse W 52-17
-[games] added Carr ’26 2026-11-28 Syracuse W 52-17
 UPDATED next game: None
-UPDATED national through 2026-11-27 {'yds': 20, 'td': 12, 'pct': 18, 'rating': 18, 'ypa': 19}
-SKIPPED: snapshot exists for BetMGM 2026-11-25
+UPDATED national through 2026-11-28 {'yds': 16, 'td': 9, 'pct': 19, 'rating': 11, 'ypa': 14}
+[heisman] FAILED: only 7 odds rows read from BetMGM
 UPDATED cohort: Jeremiah Smith, Devon Dampier, Darian Mensah, Gio Lopez
 UPDATED opponent pass-D ranks
-STORED AP Top 25 2026-11-22 1 Georgia, 2 Utah, 3 Notre Dame, 4 Miami, 5 Texas
+STORED AP Top 25 2026-11-29 1 Georgia, 2 Utah, 3 Notre Dame, 4 Miami, 5 Texas
 STORED team Notre Dame 2026: 12 games
-[team] Notre Dame 2026: 12 games; not cross-checked yet: cfbstats has 11 games through 2026-11-27, ESPN 12
+[team] Notre Dame 2026: 12 games; matches cfbstats through 2026-11-28
 STORED team Georgia 2026: 12 games
-[team] Georgia 2026: 12 games; not cross-checked yet: cfbstats has 11 games through 2026-11-27, ESPN 12
+[team] Georgia 2026: 12 games; matches cfbstats through 2026-11-28
 REFUSED: team-season Utah 2026: ESPN box scores disagree with cfbstats season totals {'to_gained': (19, 20)} (ESPN, cfbstats)
 STORED team Miami 2026: 12 games
-[team] Miami 2026: 12 games; not cross-checked yet: cfbstats has 11 games through 2026-11-27, ESPN 12
+[team] Miami 2026: 12 games; matches cfbstats through 2026-11-28
 STORED team Texas 2026: 12 games
-[team] Texas 2026: 12 games; matches cfbstats through 2026-11-27
+[team] Texas 2026: 12 games; matches cfbstats through 2026-11-28
 [team] FAILED: team seasons not stored: Utah 2026 (refused)
 STORED rb: Jonaz Walton 2026 (11 g), Nolan James, Jr. 2026 (12 g), Jeremiyah Love 2025 (12 g), Jadarian Price 2025 (12 g), Jeremiyah Love 2024 (16 g), Jadarian Price 2024 (16 g)
 STORED wr: Jordan Faison 2026 (12 g), Micah Gilbert 2026 (12 g), Jordan Faison 2025 (12 g), Malachi Fields 2025 (12 g), Jaden Greathouse 2024 (16 g), Beaux Collins 2024 (16 g)
-STORED rb national boards through 2026-11-27
-STORED wr national boards through 2026-11-27
-[natref] qb: 47 players stored (14 game logs fetched, 33 unchanged)
-STORED natref qb: 47 players through 2026-11-27
-[natref] rb: 46 players stored (10 game logs fetched, 36 unchanged)
-STORED natref rb: 46 players through 2026-11-27
-[natref] wr: 55 players stored (11 game logs fetched, 44 unchanged)
-STORED natref wr: 55 players through 2026-11-27
-FAILED sections: team
+STORED rb national boards through 2026-11-28
+STORED wr national boards through 2026-11-28
+[natref] qb: 45 players stored (31 game logs fetched, 14 unchanged)
+STORED natref qb: 45 players through 2026-11-28
+[natref] rb: 43 players stored (31 game logs fetched, 12 unchanged)
+STORED natref rb: 43 players through 2026-11-28
+[natref] wr: 56 players stored (44 game logs fetched, 12 unchanged)
+STORED natref wr: 56 players through 2026-11-28
+FAILED sections: heisman, team

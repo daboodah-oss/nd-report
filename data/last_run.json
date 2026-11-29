@@ -1,22 +1,21 @@
 {
- "at": "2026-11-28T19:52-05:00",
+ "at": "2026-11-29T16:57-05:00",
  "failed": [
+  "heisman",
   "team"
  ],
  "log": [
-  "[schedule] 2026: 12 games, 11 played",
+  "[schedule] 2026: 12 games, 12 played",
   "[schedule] ESPN finals seen: 12, latest 2026-11-28 W 52-17",
-  "[schedule] 2026-11-28 Syracuse: final from ESPN (W 52-17)",
-  "quick check: new final 2026-11-28 Syracuse W 52-17",
-  "[games] added Carr \u201926 2026-11-28 Syracuse W 52-17",
-  "[team] Notre Dame 2026: 12 games; not cross-checked yet: cfbstats has 11 games through 2026-11-27, ESPN 12",
-  "[team] Georgia 2026: 12 games; not cross-checked yet: cfbstats has 11 games through 2026-11-27, ESPN 12",
-  "[team] Miami 2026: 12 games; not cross-checked yet: cfbstats has 11 games through 2026-11-27, ESPN 12",
-  "[team] Texas 2026: 12 games; matches cfbstats through 2026-11-27",
+  "[heisman] FAILED: only 7 odds rows read from BetMGM",
+  "[team] Notre Dame 2026: 12 games; matches cfbstats through 2026-11-28",
+  "[team] Georgia 2026: 12 games; matches cfbstats through 2026-11-28",
+  "[team] Miami 2026: 12 games; matches cfbstats through 2026-11-28",
+  "[team] Texas 2026: 12 games; matches cfbstats through 2026-11-28",
   "[team] FAILED: team seasons not stored: Utah 2026 (refused)",
-  "[natref] qb: 47 players stored (14 game logs fetched, 33 unchanged)",
-  "[natref] rb: 46 players stored (10 game logs fetched, 36 unchanged)",
-  "[natref] wr: 55 players stored (11 game logs fetched, 44 unchanged)",
-  "FAILED sections: team"
+  "[natref] qb: 45 players stored (31 game logs fetched, 14 unchanged)",
+  "[natref] rb: 43 players stored (31 game logs fetched, 12 unchanged)",
+  "[natref] wr: 56 players stored (44 game logs fetched, 12 unchanged)",
+  "FAILED sections: heisman, team"
  ]
 }

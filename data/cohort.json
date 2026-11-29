@@ -721,9 +721,24 @@
      "rec": 0,
      "rec_yds": 0,
      "rec_td": 0
+    },
+    {
+     "date": "2026-11-28",
+     "opp": "Duke Blue Devils",
+     "result": "W 31-7",
+     "cmp": 13,
+     "att": 22,
+     "yds": 216,
+     "td": 2,
+     "int": 0,
+     "rush_yds": 39,
+     "rush_td": 1,
+     "rec": 0,
+     "rec_yds": 0,
+     "rec_td": 0
     }
    ]
   }
  ],
- "retrieved_at": "2026-11-29T00:51+00:00"
+ "retrieved_at": "2026-11-29T21:56+00:00"
 }
