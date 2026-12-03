@@ -39,10 +39,10 @@ STORED rb: Jonaz Walton 2026 (11 g), Nolan James, Jr. 2026 (12 g), Jeremiyah Lov
 STORED wr: Jordan Faison 2026 (12 g), Micah Gilbert 2026 (12 g), Jordan Faison 2025 (12 g), Malachi Fields 2025 (12 g), Jaden Greathouse 2024 (16 g), Beaux Collins 2024 (16 g)
 STORED rb national boards through 2026-11-28
 STORED wr national boards through 2026-11-28
-[natref] qb: 45 players stored (1 game logs fetched, 44 unchanged)
+[natref] qb: 45 players stored (0 game logs fetched, 45 unchanged)
 STORED natref qb: 45 players through 2026-11-28
-[natref] rb: 43 players stored (1 game logs fetched, 42 unchanged)
+[natref] rb: 43 players stored (0 game logs fetched, 43 unchanged)
 STORED natref rb: 43 players through 2026-11-28
-[natref] wr: 56 players stored (2 game logs fetched, 54 unchanged)
+[natref] wr: 56 players stored (0 game logs fetched, 56 unchanged)
 STORED natref wr: 56 players through 2026-11-28
 FAILED sections: heisman, team
