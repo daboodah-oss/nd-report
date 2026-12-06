@@ -1,5 +1,5 @@
 {
- "at": "2026-12-06T17:04-05:00",
+ "at": "2026-12-06T17:56-05:00",
  "failed": [
   "heisman",
   "team"
@@ -13,9 +13,9 @@
   "[team] Wake Forest 2026: 13 games; matches cfbstats through 2026-12-05",
   "[team] Texas 2026: 13 games; matches cfbstats through 2026-12-05",
   "[team] FAILED: team seasons not stored: Utah 2026 (refused)",
-  "[natref] qb: 44 players stored (12 game logs fetched, 32 unchanged)",
-  "[natref] rb: 44 players stored (13 game logs fetched, 31 unchanged)",
-  "[natref] wr: 54 players stored (12 game logs fetched, 42 unchanged)",
+  "[natref] qb: 44 players stored (0 game logs fetched, 44 unchanged)",
+  "[natref] rb: 44 players stored (0 game logs fetched, 44 unchanged)",
+  "[natref] wr: 54 players stored (0 game logs fetched, 54 unchanged)",
   "FAILED sections: heisman, team"
  ]
 }
