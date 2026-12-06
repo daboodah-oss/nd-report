@@ -375,6 +375,21 @@
      "rec": 0,
      "rec_yds": 0,
      "rec_td": 0
+    },
+    {
+     "date": "2026-12-04",
+     "opp": "Texas Tech Red Raiders",
+     "result": "W 34-33",
+     "cmp": 23,
+     "att": 40,
+     "yds": 401,
+     "td": 4,
+     "int": 1,
+     "rush_yds": 94,
+     "rush_td": 1,
+     "rec": 0,
+     "rec_yds": 0,
+     "rec_td": 0
     }
    ]
   },
@@ -563,6 +578,21 @@
      "rec": 0,
      "rec_yds": 0,
      "rec_td": 0
+    },
+    {
+     "date": "2026-12-05",
+     "opp": "Wake Forest Demon Deacons",
+     "result": "L 34-31",
+     "cmp": 28,
+     "att": 32,
+     "yds": 222,
+     "td": 2,
+     "int": 0,
+     "rush_yds": 28,
+     "rush_td": 0,
+     "rec": 0,
+     "rec_yds": 0,
+     "rec_td": 0
     }
    ]
   },
@@ -736,9 +766,24 @@
      "rec": 0,
      "rec_yds": 0,
      "rec_td": 0
+    },
+    {
+     "date": "2026-12-05",
+     "opp": "Miami Hurricanes",
+     "result": "W 34-31",
+     "cmp": 13,
+     "att": 19,
+     "yds": 206,
+     "td": 2,
+     "int": 1,
+     "rush_yds": 82,
+     "rush_td": 1,
+     "rec": 0,
+     "rec_yds": 0,
+     "rec_td": 0
     }
    ]
   }
  ],
- "retrieved_at": "2026-12-03T20:43+00:00"
+ "retrieved_at": "2026-12-06T22:03+00:00"
 }

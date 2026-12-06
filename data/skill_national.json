@@ -1,7 +1,7 @@
 {
  "rb": {
   "latest": {
-   "data_through": "2026-11-28",
+   "data_through": "2026-12-05",
    "boards": {
     "yds": {
      "label": "Rushing yards",
@@ -24,34 +24,34 @@
       },
       {
        "rank": 3,
+       "name": "Dylan Riley",
+       "team": "Boise St",
+       "g": 13,
+       "value": 1511.0
+      },
+      {
+       "rank": 4,
        "name": "Nate Sheppard",
        "team": "Duke",
        "g": 12,
        "value": 1508.0
       },
       {
-       "rank": 4,
-       "name": "Dylan Riley",
-       "team": "Boise St",
-       "g": 12,
-       "value": 1468.0
-      },
-      {
        "rank": 5,
        "name": "Messiah Burch",
        "team": "Buffalo",
-       "g": 12,
-       "value": 1440.0
+       "g": 13,
+       "value": 1460.0
       }
      ],
      "players": {
       "Jonaz Walton": {
-       "rank": 74,
+       "rank": 76,
        "value": 739.0,
        "g": 11
       },
       "Nolan James, Jr.": {
-       "rank": 55,
+       "rank": 57,
        "value": 787.0,
        "g": 12
       }
@@ -110,11 +110,18 @@
        "team": "Florida",
        "g": 12,
        "value": 17.0
+      },
+      {
+       "rank": 5,
+       "name": "A'Marion Peterson",
+       "team": "UTSA",
+       "g": 12,
+       "value": 17.0
       }
      ],
      "players": {
       "Nolan James, Jr.": {
-       "rank": 20,
+       "rank": 21,
        "value": 12.0,
        "g": 12
       }
@@ -127,24 +134,24 @@
      "top": [
       {
        "rank": 1,
-       "name": "A'Marion Peterson",
-       "team": "UTSA",
-       "g": 11,
-       "value": 8.3
-      },
-      {
-       "rank": 2,
        "name": "Jaylin Lucas",
        "team": "Tulane",
        "g": 12,
        "value": 8.23
       },
       {
-       "rank": 3,
+       "rank": 2,
        "name": "Cole Tabb",
        "team": "Cincinnati",
        "g": 12,
        "value": 8.22
+      },
+      {
+       "rank": 3,
+       "name": "A'Marion Peterson",
+       "team": "UTSA",
+       "g": 12,
+       "value": 7.87
       },
       {
        "rank": 4,
@@ -163,12 +170,12 @@
      ],
      "players": {
       "Jonaz Walton": {
-       "rank": 25,
+       "rank": 23,
        "value": 6.54,
        "g": 11
       },
       "Nolan James, Jr.": {
-       "rank": 97,
+       "rank": 95,
        "value": 5.43,
        "g": 12
       }
@@ -202,27 +209,27 @@
       },
       {
        "rank": 4,
-       "name": "Dylan Riley",
-       "team": "Boise St",
+       "name": "Torrance Burgess Jr.",
+       "team": "Texas St",
        "g": 12,
-       "value": 122.33
+       "value": 119.0
       },
       {
        "rank": 5,
-       "name": "Messiah Burch",
-       "team": "Buffalo",
-       "g": 12,
-       "value": 120.0
+       "name": "Dylan Riley",
+       "team": "Boise St",
+       "g": 13,
+       "value": 116.23
       }
      ],
      "players": {
       "Jonaz Walton": {
-       "rank": 67,
+       "rank": 65,
        "value": 67.18,
        "g": 11
       },
       "Nolan James, Jr.": {
-       "rank": 72,
+       "rank": 71,
        "value": 65.58,
        "g": 12
       }
@@ -233,7 +240,7 @@
     "Jonaz Walton",
     "Nolan James, Jr."
    ],
-   "retrieved_at": "2026-12-03T20:43+00:00"
+   "retrieved_at": "2026-12-06T22:04+00:00"
   },
   "rank_history": [
    {
@@ -354,12 +361,29 @@
       "ypg": 72
      }
     }
+   },
+   {
+    "through": "2026-12-05",
+    "ranks": {
+     "Jonaz Walton": {
+      "yds": 76,
+      "td": null,
+      "ypc": 23,
+      "ypg": 65
+     },
+     "Nolan James, Jr.": {
+      "yds": 57,
+      "td": 21,
+      "ypc": 95,
+      "ypg": 71
+     }
+    }
    }
   ]
  },
  "wr": {
   "latest": {
-   "data_through": "2026-11-28",
+   "data_through": "2026-12-05",
    "boards": {
     "rec": {
      "label": "Receptions",
@@ -404,7 +428,7 @@
      ],
      "players": {
       "Jordan Faison": {
-       "rank": 44,
+       "rank": 48,
        "value": 62.0,
        "g": 12
       }
@@ -431,34 +455,34 @@
       },
       {
        "rank": 3,
+       "name": "Carlos Hernandez",
+       "team": "Wake Forest",
+       "g": 13,
+       "value": 1347.0
+      },
+      {
+       "rank": 4,
        "name": "Reed Harris",
        "team": "Arizona State",
        "g": 12,
        "value": 1332.0
       },
       {
-       "rank": 4,
-       "name": "Umari Hatcher",
-       "team": "Syracuse",
-       "g": 12,
-       "value": 1274.0
-      },
-      {
        "rank": 5,
-       "name": "Isaiah Myers",
-       "team": "MO State",
-       "g": 12,
-       "value": 1273.0
+       "name": "Charlie Becker",
+       "team": "Indiana",
+       "g": 13,
+       "value": 1293.0
       }
      ],
      "players": {
       "Jordan Faison": {
-       "rank": 49,
+       "rank": 53,
        "value": 836.0,
        "g": 12
       },
       "Micah Gilbert": {
-       "rank": 88,
+       "rank": 89,
        "value": 680.0,
        "g": 12
       }
@@ -492,41 +516,27 @@
       },
       {
        "rank": 4,
+       "name": "Charlie Becker",
+       "team": "Indiana",
+       "g": 13,
+       "value": 14.0
+      },
+      {
+       "rank": 4,
        "name": "Collin Dixon",
        "team": "Illinois",
        "g": 12,
        "value": 14.0
-      },
-      {
-       "rank": 5,
-       "name": "Malachi Toney",
-       "team": "Miami",
-       "g": 8,
-       "value": 13.0
-      },
-      {
-       "rank": 5,
-       "name": "Reed Harris",
-       "team": "Arizona State",
-       "g": 12,
-       "value": 13.0
-      },
-      {
-       "rank": 5,
-       "name": "Charlie Becker",
-       "team": "Indiana",
-       "g": 12,
-       "value": 13.0
       }
      ],
      "players": {
       "Jordan Faison": {
-       "rank": 28,
+       "rank": 29,
        "value": 8.0,
        "g": 12
       },
       "Micah Gilbert": {
-       "rank": 59,
+       "rank": 62,
        "value": 6.0,
        "g": 12
       }
@@ -541,8 +551,8 @@
        "rank": 1,
        "name": "Aidan Mizell",
        "team": "UCLA",
-       "g": 10,
-       "value": 27.75
+       "g": 11,
+       "value": 24.38
       },
       {
        "rank": 2,
@@ -553,29 +563,29 @@
       },
       {
        "rank": 3,
-       "name": "Deondre Johnson",
-       "team": "J'ville St",
-       "g": 12,
-       "value": 21.09
+       "name": "Jack Foley",
+       "team": "Wake Forest",
+       "g": 13,
+       "value": 21.2
       },
       {
        "rank": 4,
-       "name": "Jack Foley",
-       "team": "Wake Forest",
-       "g": 12,
-       "value": 20.82
-      },
-      {
-       "rank": 5,
        "name": "DJ Epps",
        "team": "WVU",
        "g": 12,
        "value": 20.69
+      },
+      {
+       "rank": 5,
+       "name": "Deondre Johnson",
+       "team": "J'ville St",
+       "g": 13,
+       "value": 20.11
       }
      ],
      "players": {
       "Micah Gilbert": {
-       "rank": 53,
+       "rank": 52,
        "value": 16.19,
        "g": 12
       }
@@ -624,12 +634,12 @@
      ],
      "players": {
       "Jordan Faison": {
-       "rank": 52,
+       "rank": 51,
        "value": 69.7,
        "g": 12
       },
       "Micah Gilbert": {
-       "rank": 93,
+       "rank": 92,
        "value": 56.7,
        "g": 12
       }
@@ -640,7 +650,7 @@
     "Jordan Faison",
     "Micah Gilbert"
    ],
-   "retrieved_at": "2026-12-03T20:44+00:00"
+   "retrieved_at": "2026-12-06T22:04+00:00"
   },
   "rank_history": [
    {
@@ -773,6 +783,25 @@
       "td": 59,
       "ypr": 53,
       "ypg": 93
+     }
+    }
+   },
+   {
+    "through": "2026-12-05",
+    "ranks": {
+     "Jordan Faison": {
+      "rec": 48,
+      "yds": 53,
+      "td": 29,
+      "ypr": null,
+      "ypg": 51
+     },
+     "Micah Gilbert": {
+      "rec": null,
+      "yds": 89,
+      "td": 62,
+      "ypr": 52,
+      "ypg": 92
      }
     }
    }
