@@ -2654,7 +2654,7 @@
       }
      ],
      "complete": false,
-     "retrieved_at": "2026-12-07T02:04+00:00",
+     "retrieved_at": "2026-12-10T05:15+00:00",
      "check": "cfbstats season totals matched through 2026-12-05",
      "cfbstats_url": "https://cfbstats.com/2026/team/513/index.html"
     },
@@ -4786,7 +4786,7 @@
       }
      ],
      "complete": false,
-     "retrieved_at": "2026-12-07T02:04+00:00",
+     "retrieved_at": "2026-12-10T05:15+00:00",
      "check": "cfbstats season totals matched through 2026-12-05",
      "cfbstats_url": "https://cfbstats.com/2026/team/257/index.html"
     }
@@ -4949,12 +4949,80 @@
        "to_gained": 4,
        "third_conv": 7,
        "third_att": 15
+      },
+      {
+       "event": "401856864",
+       "date": "2026-11-14",
+       "opp": "Arizona",
+       "opp_id": "12",
+       "site": "A",
+       "pf": 40,
+       "pa": 39,
+       "result": "W 40-39",
+       "total_yds": 500,
+       "rush_yds": 296,
+       "pass_yds": 204,
+       "to_lost": 3,
+       "to_gained": 1,
+       "third_conv": 6,
+       "third_att": 11
+      },
+      {
+       "event": "401856872",
+       "date": "2026-11-21",
+       "opp": "TCU",
+       "opp_id": "2628",
+       "site": "A",
+       "pf": 38,
+       "pa": 17,
+       "result": "W 38-17",
+       "total_yds": 421,
+       "rush_yds": 143,
+       "pass_yds": 278,
+       "to_lost": 0,
+       "to_gained": 2,
+       "third_conv": 7,
+       "third_att": 14
+      },
+      {
+       "event": "401856880",
+       "date": "2026-11-27",
+       "opp": "West Virginia",
+       "opp_id": "277",
+       "site": "H",
+       "pf": 52,
+       "pa": 28,
+       "result": "W 52-28",
+       "total_yds": 531,
+       "rush_yds": 111,
+       "pass_yds": 420,
+       "to_lost": 1,
+       "to_gained": 0,
+       "third_conv": 7,
+       "third_att": 13
+      },
+      {
+       "event": "401869533",
+       "date": "2026-12-04",
+       "opp": "Texas Tech",
+       "opp_id": "2641",
+       "site": "N",
+       "pf": 34,
+       "pa": 33,
+       "result": "W 34-33",
+       "total_yds": 523,
+       "rush_yds": 122,
+       "pass_yds": 401,
+       "to_lost": 1,
+       "to_gained": 0,
+       "third_conv": 6,
+       "third_att": 15
       }
      ],
      "complete": false,
-     "retrieved_at": "2026-11-08T05:09+00:00",
-     "check": "not cross-checked yet: cfbstats has 8 games through 2026-11-06, ESPN 9",
-     "cfbstats_url": null
+     "retrieved_at": "2026-12-10T05:15+00:00",
+     "check": "cfbstats season totals matched through 2026-12-05, except turnovers gained 19 in ESPN box scores vs 20 on cfbstats",
+     "cfbstats_url": "https://cfbstats.com/2026/team/732/index.html"
     }
    }
   },
@@ -5186,7 +5254,7 @@
       }
      ],
      "complete": false,
-     "retrieved_at": "2026-12-07T02:04+00:00",
+     "retrieved_at": "2026-12-10T05:15+00:00",
      "check": "cfbstats season totals matched through 2026-12-05",
      "cfbstats_url": "https://cfbstats.com/2026/team/703/index.html"
     }
@@ -5420,7 +5488,7 @@
       }
      ],
      "complete": false,
-     "retrieved_at": "2026-12-07T02:04+00:00",
+     "retrieved_at": "2026-12-10T05:15+00:00",
      "check": "cfbstats season totals matched through 2026-12-05",
      "cfbstats_url": "https://cfbstats.com/2026/team/749/index.html"
     }
@@ -5481,6 +5549,6 @@
    }
   ],
   "source_url": "https://www.espn.com/college-football/rankings",
-  "retrieved_at": "2026-12-07T02:03+00:00"
+  "retrieved_at": "2026-12-10T05:15+00:00"
  }
 }
