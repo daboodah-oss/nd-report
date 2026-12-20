@@ -3,20 +3,31 @@
  "source": "cfbstats.com national player leaders, passing, all games (FBS)",
  "qualifier_note": "Completion %, passer rating and yards per attempt require 15 pass attempts per game played and 75% of team games (cfbstats/NCAA rule). Yards and TD have no qualifier.",
  "latest": {
-  "data_through": "2026-12-15",
+  "data_through": "2026-12-19",
   "boards": {
    "yds": {
     "rows": [
      {
       "name": "Darian Mensah",
       "team": "Miami",
-      "g": 13,
-      "cmp": 324,
-      "att": 426,
-      "yds": 3970,
-      "td": 36,
+      "g": 14,
+      "cmp": 365,
+      "att": 478,
+      "yds": 4330,
+      "td": 38,
       "int": 4,
-      "src_rating": 180.35
+      "src_rating": 177.03
+     },
+     {
+      "name": "Caden Veltkamp",
+      "team": "FAU",
+      "g": 13,
+      "cmp": 350,
+      "att": 503,
+      "yds": 4013,
+      "td": 35,
+      "int": 8,
+      "src_rating": 156.38
      },
      {
       "name": "Drew Mestemaker",
@@ -28,17 +39,6 @@
       "td": 34,
       "int": 11,
       "src_rating": 162.29
-     },
-     {
-      "name": "Caden Veltkamp",
-      "team": "FAU",
-      "g": 12,
-      "cmp": 326,
-      "att": 467,
-      "yds": 3725,
-      "td": 34,
-      "int": 7,
-      "src_rating": 157.84
      },
      {
       "name": "Noah Fifita",
@@ -63,7 +63,7 @@
       "src_rating": 162.32
      }
     ],
-    "cur_rank": 20,
+    "cur_rank": 22,
     "label": "Passing yards",
     "source_url": "https://cfbstats.com/2026/leader/national/player/split01/category02/sort08.html"
    },
@@ -72,13 +72,24 @@
      {
       "name": "Darian Mensah",
       "team": "Miami",
-      "g": 13,
-      "cmp": 324,
-      "att": 426,
-      "yds": 3970,
-      "td": 36,
+      "g": 14,
+      "cmp": 365,
+      "att": 478,
+      "yds": 4330,
+      "td": 38,
       "int": 4,
-      "src_rating": 180.35
+      "src_rating": 177.03
+     },
+     {
+      "name": "Caden Veltkamp",
+      "team": "FAU",
+      "g": 13,
+      "cmp": 350,
+      "att": 503,
+      "yds": 4013,
+      "td": 35,
+      "int": 8,
+      "src_rating": 156.38
      },
      {
       "name": "Drew Mestemaker",
@@ -90,17 +101,6 @@
       "td": 34,
       "int": 11,
       "src_rating": 162.29
-     },
-     {
-      "name": "Caden Veltkamp",
-      "team": "FAU",
-      "g": 12,
-      "cmp": 326,
-      "att": 467,
-      "yds": 3725,
-      "td": 34,
-      "int": 7,
-      "src_rating": 157.84
      },
      {
       "name": "Devon Dampier",
@@ -134,13 +134,13 @@
      {
       "name": "Darian Mensah",
       "team": "Miami",
-      "g": 13,
-      "cmp": 324,
-      "att": 426,
-      "yds": 3970,
-      "td": 36,
+      "g": 14,
+      "cmp": 365,
+      "att": 478,
+      "yds": 4330,
+      "td": 38,
       "int": 4,
-      "src_rating": 180.35
+      "src_rating": 177.03
      },
      {
       "name": "Gunner Stockton",
@@ -208,13 +208,13 @@
      {
       "name": "Darian Mensah",
       "team": "Miami",
-      "g": 13,
-      "cmp": 324,
-      "att": 426,
-      "yds": 3970,
-      "td": 36,
+      "g": 14,
+      "cmp": 365,
+      "att": 478,
+      "yds": 4330,
+      "td": 38,
       "int": 4,
-      "src_rating": 180.35
+      "src_rating": 177.03
      },
      {
       "name": "Gio Lopez",
@@ -239,18 +239,18 @@
       "src_rating": 173.38
      },
      {
-      "name": "Josh Hoover",
-      "team": "Indiana",
+      "name": "Thomas Castellanos",
+      "team": "Texas Tech",
       "g": 12,
-      "cmp": 156,
-      "att": 254,
-      "yds": 2380,
-      "td": 25,
-      "int": 2,
-      "src_rating": 171.04
+      "cmp": 109,
+      "att": 189,
+      "yds": 1805,
+      "td": 23,
+      "int": 5,
+      "src_rating": 172.76
      }
     ],
-    "cur_rank": 11,
+    "cur_rank": 12,
     "label": "Passer rating",
     "source_url": "https://cfbstats.com/2026/leader/national/player/split01/category02/sort02.html",
     "qualified": true
@@ -330,7 +330,7 @@
    "int": 4,
    "src_rating": 164.1
   },
-  "retrieved_at": "2026-12-17T01:36+00:00"
+  "retrieved_at": "2026-12-20T18:49+00:00"
  },
  "rank_history": [
   {
@@ -433,13 +433,13 @@
    }
   },
   {
-   "through": "2026-12-15",
+   "through": "2026-12-19",
    "games": 12,
    "ranks": {
-    "yds": 20,
+    "yds": 22,
     "td": 9,
     "pct": 17,
-    "rating": 11,
+    "rating": 12,
     "ypa": 15
    }
   }

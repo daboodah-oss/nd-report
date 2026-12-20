@@ -781,9 +781,24 @@
      "rec": 0,
      "rec_yds": 0,
      "rec_td": 0
+    },
+    {
+     "date": "2026-12-19",
+     "opp": "Texas Tech Red Raiders",
+     "result": "W 35-33 2OT",
+     "cmp": 41,
+     "att": 52,
+     "yds": 360,
+     "td": 2,
+     "int": 0,
+     "rush_yds": -14,
+     "rush_td": 1,
+     "rec": 0,
+     "rec_yds": 0,
+     "rec_td": 0
     }
    ]
   }
  ],
- "retrieved_at": "2026-12-17T01:36+00:00"
+ "retrieved_at": "2026-12-20T18:49+00:00"
 }
