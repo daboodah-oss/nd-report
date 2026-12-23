@@ -1,7 +1,7 @@
 {
  "rb": {
   "latest": {
-   "data_through": "2026-12-19",
+   "data_through": "2026-12-22",
    "boards": {
     "yds": {
      "label": "Rushing yards",
@@ -31,27 +31,27 @@
       },
       {
        "rank": 4,
+       "name": "Torrance Burgess Jr.",
+       "team": "Texas St",
+       "g": 13,
+       "value": 1602.0
+      },
+      {
+       "rank": 5,
        "name": "Dylan Riley",
        "team": "Boise St",
        "g": 14,
        "value": 1527.0
-      },
-      {
-       "rank": 5,
-       "name": "Nate Sheppard",
-       "team": "Duke",
-       "g": 12,
-       "value": 1508.0
       }
      ],
      "players": {
       "Jonaz Walton": {
-       "rank": 79,
+       "rank": 80,
        "value": 739.0,
        "g": 11
       },
       "Nolan James, Jr.": {
-       "rank": 57,
+       "rank": 58,
        "value": 787.0,
        "g": 12
       }
@@ -128,7 +128,7 @@
      ],
      "players": {
       "Nolan James, Jr.": {
-       "rank": 22,
+       "rank": 23,
        "value": 12.0,
        "g": 12
       }
@@ -177,7 +177,7 @@
      ],
      "players": {
       "Jonaz Walton": {
-       "rank": 23,
+       "rank": 22,
        "value": 6.54,
        "g": 11
       },
@@ -218,8 +218,8 @@
        "rank": 4,
        "name": "Torrance Burgess Jr.",
        "team": "Texas St",
-       "g": 12,
-       "value": 119.0
+       "g": 13,
+       "value": 123.23
       },
       {
        "rank": 5,
@@ -231,12 +231,12 @@
      ],
      "players": {
       "Jonaz Walton": {
-       "rank": 66,
+       "rank": 65,
        "value": 67.18,
        "g": 11
       },
       "Nolan James, Jr.": {
-       "rank": 69,
+       "rank": 68,
        "value": 65.58,
        "g": 12
       }
@@ -247,7 +247,7 @@
     "Jonaz Walton",
     "Nolan James, Jr."
    ],
-   "retrieved_at": "2026-12-20T23:50+00:00"
+   "retrieved_at": "2026-12-23T20:11+00:00"
   },
   "rank_history": [
    {
@@ -419,12 +419,29 @@
       "ypg": 69
      }
     }
+   },
+   {
+    "through": "2026-12-22",
+    "ranks": {
+     "Jonaz Walton": {
+      "yds": 80,
+      "td": null,
+      "ypc": 22,
+      "ypg": 65
+     },
+     "Nolan James, Jr.": {
+      "yds": 58,
+      "td": 23,
+      "ypc": 92,
+      "ypg": 68
+     }
+    }
    }
   ]
  },
  "wr": {
   "latest": {
-   "data_through": "2026-12-19",
+   "data_through": "2026-12-22",
    "boards": {
     "rec": {
      "label": "Receptions",
@@ -469,7 +486,7 @@
      ],
      "players": {
       "Jordan Faison": {
-       "rank": 49,
+       "rank": 51,
        "value": 62.0,
        "g": 12
       }
@@ -523,7 +540,7 @@
        "g": 12
       },
       "Micah Gilbert": {
-       "rank": 95,
+       "rank": 97,
        "value": 680.0,
        "g": 12
       }
@@ -675,12 +692,12 @@
      ],
      "players": {
       "Jordan Faison": {
-       "rank": 51,
+       "rank": 50,
        "value": 69.7,
        "g": 12
       },
       "Micah Gilbert": {
-       "rank": 94,
+       "rank": 95,
        "value": 56.7,
        "g": 12
       }
@@ -691,7 +708,7 @@
     "Jordan Faison",
     "Micah Gilbert"
    ],
-   "retrieved_at": "2026-12-20T23:50+00:00"
+   "retrieved_at": "2026-12-23T20:11+00:00"
   },
   "rank_history": [
    {
@@ -881,6 +898,25 @@
       "td": 65,
       "ypr": 52,
       "ypg": 94
+     }
+    }
+   },
+   {
+    "through": "2026-12-22",
+    "ranks": {
+     "Jordan Faison": {
+      "rec": 51,
+      "yds": 54,
+      "td": 31,
+      "ypr": null,
+      "ypg": 50
+     },
+     "Micah Gilbert": {
+      "rec": null,
+      "yds": 97,
+      "td": 65,
+      "ypr": 52,
+      "ypg": 95
      }
     }
    }

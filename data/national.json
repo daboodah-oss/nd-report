@@ -3,7 +3,7 @@
  "source": "cfbstats.com national player leaders, passing, all games (FBS)",
  "qualifier_note": "Completion %, passer rating and yards per attempt require 15 pass attempts per game played and 75% of team games (cfbstats/NCAA rule). Yards and TD have no qualifier.",
  "latest": {
-  "data_through": "2026-12-19",
+  "data_through": "2026-12-22",
   "boards": {
    "yds": {
     "rows": [
@@ -63,7 +63,7 @@
       "src_rating": 162.32
      }
     ],
-    "cur_rank": 22,
+    "cur_rank": 23,
     "label": "Passing yards",
     "source_url": "https://cfbstats.com/2026/leader/national/player/split01/category02/sort08.html"
    },
@@ -187,7 +187,7 @@
       "src_rating": 151.57
      }
     ],
-    "cur_rank": 17,
+    "cur_rank": 16,
     "label": "Completion %",
     "source_url": "https://cfbstats.com/2026/leader/national/player/split01/category02/sort03.html",
     "qualified": true
@@ -330,7 +330,7 @@
    "int": 4,
    "src_rating": 164.1
   },
-  "retrieved_at": "2026-12-20T23:50+00:00"
+  "retrieved_at": "2026-12-23T20:11+00:00"
  },
  "rank_history": [
   {
@@ -439,6 +439,17 @@
     "yds": 22,
     "td": 9,
     "pct": 17,
+    "rating": 12,
+    "ypa": 15
+   }
+  },
+  {
+   "through": "2026-12-22",
+   "games": 12,
+   "ranks": {
+    "yds": 23,
+    "td": 9,
+    "pct": 16,
     "rating": 12,
     "ypa": 15
    }
