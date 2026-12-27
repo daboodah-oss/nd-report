@@ -1,5 +1,5 @@
 {
- "at": "2026-12-27T14:09-05:00",
+ "at": "2026-12-27T16:01-05:00",
  "failed": [],
  "log": [
   "[schedule] 2026: 13 games, 12 played",
@@ -11,9 +11,9 @@
   "[team] Utah 2026: 13 games; matches cfbstats through 2026-12-26",
   "[team] Wake Forest 2026: 13 games; matches cfbstats through 2026-12-26",
   "[team] Texas 2026: 14 games; matches cfbstats through 2026-12-26",
-  "[natref] qb: 43 players stored (5 game logs fetched, 38 unchanged)",
-  "[natref] rb: 45 players stored (5 game logs fetched, 40 unchanged)",
-  "[natref] wr: 54 players stored (6 game logs fetched, 48 unchanged)",
+  "[natref] qb: 43 players stored (0 game logs fetched, 43 unchanged)",
+  "[natref] rb: 45 players stored (0 game logs fetched, 45 unchanged)",
+  "[natref] wr: 54 players stored (0 game logs fetched, 54 unchanged)",
   "FAILED sections: none"
  ]
 }
