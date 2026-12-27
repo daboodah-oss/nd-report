@@ -1,7 +1,7 @@
 {
  "rb": {
   "latest": {
-   "data_through": "2026-12-22",
+   "data_through": "2026-12-26",
    "boards": {
     "yds": {
      "label": "Rushing yards",
@@ -46,12 +46,12 @@
      ],
      "players": {
       "Jonaz Walton": {
-       "rank": 80,
+       "rank": 82,
        "value": 739.0,
        "g": 11
       },
       "Nolan James, Jr.": {
-       "rank": 58,
+       "rank": 61,
        "value": 787.0,
        "g": 12
       }
@@ -128,7 +128,7 @@
      ],
      "players": {
       "Nolan James, Jr.": {
-       "rank": 23,
+       "rank": 24,
        "value": 12.0,
        "g": 12
       }
@@ -148,24 +148,24 @@
       },
       {
        "rank": 2,
-       "name": "Jaylin Lucas",
-       "team": "Tulane",
-       "g": 12,
-       "value": 8.23
-      },
-      {
-       "rank": 3,
        "name": "Cole Tabb",
        "team": "Cincinnati",
        "g": 13,
        "value": 8.11
       },
       {
-       "rank": 4,
+       "rank": 3,
        "name": "A'Marion Peterson",
        "team": "UTSA",
        "g": 12,
        "value": 7.87
+      },
+      {
+       "rank": 4,
+       "name": "Jaylin Lucas",
+       "team": "Tulane",
+       "g": 13,
+       "value": 7.75
       },
       {
        "rank": 5,
@@ -177,12 +177,12 @@
      ],
      "players": {
       "Jonaz Walton": {
-       "rank": 22,
+       "rank": 23,
        "value": 6.54,
        "g": 11
       },
       "Nolan James, Jr.": {
-       "rank": 92,
+       "rank": 90,
        "value": 5.43,
        "g": 12
       }
@@ -247,7 +247,7 @@
     "Jonaz Walton",
     "Nolan James, Jr."
    ],
-   "retrieved_at": "2026-12-24T00:48+00:00"
+   "retrieved_at": "2026-12-27T19:09+00:00"
   },
   "rank_history": [
    {
@@ -421,18 +421,18 @@
     }
    },
    {
-    "through": "2026-12-22",
+    "through": "2026-12-26",
     "ranks": {
      "Jonaz Walton": {
-      "yds": 80,
+      "yds": 82,
       "td": null,
-      "ypc": 22,
+      "ypc": 23,
       "ypg": 65
      },
      "Nolan James, Jr.": {
-      "yds": 58,
-      "td": 23,
-      "ypc": 92,
+      "yds": 61,
+      "td": 24,
+      "ypc": 90,
       "ypg": 68
      }
     }
@@ -441,7 +441,7 @@
  },
  "wr": {
   "latest": {
-   "data_through": "2026-12-22",
+   "data_through": "2026-12-26",
    "boards": {
     "rec": {
      "label": "Receptions",
@@ -486,7 +486,7 @@
      ],
      "players": {
       "Jordan Faison": {
-       "rank": 51,
+       "rank": 54,
        "value": 62.0,
        "g": 12
       }
@@ -499,17 +499,17 @@
      "top": [
       {
        "rank": 1,
+       "name": "Jesse Legree",
+       "team": "Oregon State",
+       "g": 13,
+       "value": 1573.0
+      },
+      {
+       "rank": 2,
        "name": "Jeremiah Smith",
        "team": "Ohio State",
        "g": 12,
        "value": 1572.0
-      },
-      {
-       "rank": 2,
-       "name": "Jesse Legree",
-       "team": "Oregon State",
-       "g": 12,
-       "value": 1541.0
       },
       {
        "rank": 3,
@@ -538,11 +538,6 @@
        "rank": 54,
        "value": 836.0,
        "g": 12
-      },
-      "Micah Gilbert": {
-       "rank": 97,
-       "value": 680.0,
-       "g": 12
       }
      }
     },
@@ -562,8 +557,8 @@
        "rank": 2,
        "name": "Jesse Legree",
        "team": "Oregon State",
-       "g": 12,
-       "value": 16.0
+       "g": 13,
+       "value": 17.0
       },
       {
        "rank": 3,
@@ -589,12 +584,12 @@
      ],
      "players": {
       "Jordan Faison": {
-       "rank": 31,
+       "rank": 33,
        "value": 8.0,
        "g": 12
       },
       "Micah Gilbert": {
-       "rank": 65,
+       "rank": 67,
        "value": 6.0,
        "g": 12
       }
@@ -607,17 +602,17 @@
      "top": [
       {
        "rank": 1,
+       "name": "Kayden McGee",
+       "team": "UNLV",
+       "g": 12,
+       "value": 24.97
+      },
+      {
+       "rank": 2,
        "name": "Aidan Mizell",
        "team": "UCLA",
        "g": 11,
        "value": 24.38
-      },
-      {
-       "rank": 2,
-       "name": "Kayden McGee",
-       "team": "UNLV",
-       "g": 11,
-       "value": 23.42
       },
       {
        "rank": 3,
@@ -643,7 +638,7 @@
      ],
      "players": {
       "Micah Gilbert": {
-       "rank": 52,
+       "rank": 50,
        "value": 16.19,
        "g": 12
       }
@@ -665,8 +660,8 @@
        "rank": 2,
        "name": "Jesse Legree",
        "team": "Oregon State",
-       "g": 12,
-       "value": 128.4
+       "g": 13,
+       "value": 121.0
       },
       {
        "rank": 3,
@@ -697,7 +692,7 @@
        "g": 12
       },
       "Micah Gilbert": {
-       "rank": 95,
+       "rank": 97,
        "value": 56.7,
        "g": 12
       }
@@ -708,7 +703,7 @@
     "Jordan Faison",
     "Micah Gilbert"
    ],
-   "retrieved_at": "2026-12-24T00:48+00:00"
+   "retrieved_at": "2026-12-27T19:09+00:00"
   },
   "rank_history": [
    {
@@ -902,21 +897,21 @@
     }
    },
    {
-    "through": "2026-12-22",
+    "through": "2026-12-26",
     "ranks": {
      "Jordan Faison": {
-      "rec": 51,
+      "rec": 54,
       "yds": 54,
-      "td": 31,
+      "td": 33,
       "ypr": null,
       "ypg": 50
      },
      "Micah Gilbert": {
       "rec": null,
-      "yds": 97,
-      "td": 65,
-      "ypr": 52,
-      "ypg": 95
+      "yds": null,
+      "td": 67,
+      "ypr": 50,
+      "ypg": 97
      }
     }
    }

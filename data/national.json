@@ -3,7 +3,7 @@
  "source": "cfbstats.com national player leaders, passing, all games (FBS)",
  "qualifier_note": "Completion %, passer rating and yards per attempt require 15 pass attempts per game played and 75% of team games (cfbstats/NCAA rule). Yards and TD have no qualifier.",
  "latest": {
-  "data_through": "2026-12-22",
+  "data_through": "2026-12-26",
   "boards": {
    "yds": {
     "rows": [
@@ -250,7 +250,7 @@
       "src_rating": 172.76
      }
     ],
-    "cur_rank": 12,
+    "cur_rank": 11,
     "label": "Passer rating",
     "source_url": "https://cfbstats.com/2026/leader/national/player/split01/category02/sort02.html",
     "qualified": true
@@ -280,17 +280,6 @@
       "src_rating": 183.29
      },
      {
-      "name": "Deshawn Purdie",
-      "team": "Liberty",
-      "g": 13,
-      "cmp": 172,
-      "att": 265,
-      "yds": 2586,
-      "td": 16,
-      "int": 1,
-      "src_rating": 166.06
-     },
-     {
       "name": "Marcus Stokes",
       "team": "Memphis",
       "g": 12,
@@ -311,6 +300,17 @@
       "td": 14,
       "int": 3,
       "src_rating": 155.73
+     },
+     {
+      "name": "Thomas Castellanos",
+      "team": "Texas Tech",
+      "g": 12,
+      "cmp": 109,
+      "att": 189,
+      "yds": 1805,
+      "td": 23,
+      "int": 5,
+      "src_rating": 172.76
      }
     ],
     "cur_rank": 15,
@@ -330,7 +330,7 @@
    "int": 4,
    "src_rating": 164.1
   },
-  "retrieved_at": "2026-12-24T00:48+00:00"
+  "retrieved_at": "2026-12-27T19:09+00:00"
  },
  "rank_history": [
   {
@@ -444,13 +444,13 @@
    }
   },
   {
-   "through": "2026-12-22",
+   "through": "2026-12-26",
    "games": 12,
    "ranks": {
     "yds": 23,
     "td": 9,
     "pct": 16,
-    "rating": 12,
+    "rating": 11,
     "ypa": 15
    }
   }
