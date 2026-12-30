@@ -1,7 +1,7 @@
 {
  "rb": {
   "latest": {
-   "data_through": "2026-12-26",
+   "data_through": "2026-12-29",
    "boards": {
     "yds": {
      "label": "Rushing yards",
@@ -38,20 +38,20 @@
       },
       {
        "rank": 5,
-       "name": "Dylan Riley",
-       "team": "Boise St",
-       "g": 14,
-       "value": 1527.0
+       "name": "Nate Sheppard",
+       "team": "Duke",
+       "g": 13,
+       "value": 1562.0
       }
      ],
      "players": {
       "Jonaz Walton": {
-       "rank": 82,
+       "rank": 83,
        "value": 739.0,
        "g": 11
       },
       "Nolan James, Jr.": {
-       "rank": 61,
+       "rank": 63,
        "value": 787.0,
        "g": 12
       }
@@ -70,25 +70,25 @@
        "value": 23.0
       },
       {
-       "rank": 2,
+       "rank": 1,
        "name": "Nate Sheppard",
        "team": "Duke",
-       "g": 12,
-       "value": 21.0
+       "g": 13,
+       "value": 23.0
       },
       {
-       "rank": 2,
+       "rank": 3,
+       "name": "Cale Hellums",
+       "team": "Army",
+       "g": 13,
+       "value": 22.0
+      },
+      {
+       "rank": 4,
        "name": "Michael Hawkins Jr.",
        "team": "WVU",
        "g": 11,
        "value": 21.0
-      },
-      {
-       "rank": 4,
-       "name": "Cale Hellums",
-       "team": "Army",
-       "g": 12,
-       "value": 20.0
       },
       {
        "rank": 5,
@@ -143,8 +143,8 @@
        "rank": 1,
        "name": "Bryson Luter",
        "team": "Army",
-       "g": 9,
-       "value": 10.34
+       "g": 10,
+       "value": 9.64
       },
       {
        "rank": 2,
@@ -182,7 +182,7 @@
        "g": 11
       },
       "Nolan James, Jr.": {
-       "rank": 90,
+       "rank": 92,
        "value": 5.43,
        "g": 12
       }
@@ -209,17 +209,17 @@
       },
       {
        "rank": 3,
-       "name": "Nate Sheppard",
-       "team": "Duke",
-       "g": 12,
-       "value": 125.67
-      },
-      {
-       "rank": 4,
        "name": "Torrance Burgess Jr.",
        "team": "Texas St",
        "g": 13,
        "value": 123.23
+      },
+      {
+       "rank": 4,
+       "name": "Nate Sheppard",
+       "team": "Duke",
+       "g": 13,
+       "value": 120.15
       },
       {
        "rank": 5,
@@ -231,12 +231,12 @@
      ],
      "players": {
       "Jonaz Walton": {
-       "rank": 65,
+       "rank": 66,
        "value": 67.18,
        "g": 11
       },
       "Nolan James, Jr.": {
-       "rank": 68,
+       "rank": 69,
        "value": 65.58,
        "g": 12
       }
@@ -247,7 +247,7 @@
     "Jonaz Walton",
     "Nolan James, Jr."
    ],
-   "retrieved_at": "2026-12-28T00:15+00:00"
+   "retrieved_at": "2026-12-30T20:53+00:00"
   },
   "rank_history": [
    {
@@ -436,12 +436,29 @@
       "ypg": 68
      }
     }
+   },
+   {
+    "through": "2026-12-29",
+    "ranks": {
+     "Jonaz Walton": {
+      "yds": 83,
+      "td": null,
+      "ypc": 23,
+      "ypg": 66
+     },
+     "Nolan James, Jr.": {
+      "yds": 63,
+      "td": 24,
+      "ypc": 92,
+      "ypg": 69
+     }
+    }
    }
   ]
  },
  "wr": {
   "latest": {
-   "data_through": "2026-12-26",
+   "data_through": "2026-12-29",
    "boards": {
     "rec": {
      "label": "Receptions",
@@ -486,7 +503,7 @@
      ],
      "players": {
       "Jordan Faison": {
-       "rank": 54,
+       "rank": 55,
        "value": 62.0,
        "g": 12
       }
@@ -535,7 +552,7 @@
      ],
      "players": {
       "Jordan Faison": {
-       "rank": 54,
+       "rank": 55,
        "value": 836.0,
        "g": 12
       }
@@ -692,7 +709,7 @@
        "g": 12
       },
       "Micah Gilbert": {
-       "rank": 97,
+       "rank": 95,
        "value": 56.7,
        "g": 12
       }
@@ -703,7 +720,7 @@
     "Jordan Faison",
     "Micah Gilbert"
    ],
-   "retrieved_at": "2026-12-28T00:15+00:00"
+   "retrieved_at": "2026-12-30T20:53+00:00"
   },
   "rank_history": [
    {
@@ -912,6 +929,25 @@
       "td": 67,
       "ypr": 50,
       "ypg": 97
+     }
+    }
+   },
+   {
+    "through": "2026-12-29",
+    "ranks": {
+     "Jordan Faison": {
+      "rec": 55,
+      "yds": 55,
+      "td": 33,
+      "ypr": null,
+      "ypg": 50
+     },
+     "Micah Gilbert": {
+      "rec": null,
+      "yds": null,
+      "td": 67,
+      "ypr": 50,
+      "ypg": 95
      }
     }
    }

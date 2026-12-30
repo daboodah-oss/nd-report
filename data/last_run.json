@@ -1,19 +1,19 @@
 {
- "at": "2026-12-27T19:16-05:00",
+ "at": "2026-12-30T15:53-05:00",
  "failed": [],
  "log": [
   "[schedule] 2026: 13 games, 12 played",
   "[schedule] ESPN finals seen: 0",
   "[games] next game kickoff: {'kickoff': '2027-01-01T12:00-05:00', 'tv': 'TNT'}",
   "[heisman] BetMGM list: 4 players, 4 priced",
-  "[team] Notre Dame 2026: 12 games; matches cfbstats through 2026-12-26",
-  "[team] Georgia 2026: 13 games; matches cfbstats through 2026-12-26",
-  "[team] Utah 2026: 13 games; matches cfbstats through 2026-12-26",
-  "[team] Wake Forest 2026: 13 games; matches cfbstats through 2026-12-26",
-  "[team] Texas 2026: 14 games; matches cfbstats through 2026-12-26",
-  "[natref] qb: 43 players stored (0 game logs fetched, 43 unchanged)",
-  "[natref] rb: 45 players stored (0 game logs fetched, 45 unchanged)",
-  "[natref] wr: 54 players stored (0 game logs fetched, 54 unchanged)",
+  "[team] Notre Dame 2026: 12 games; matches cfbstats through 2026-12-29",
+  "[team] Georgia 2026: 13 games; matches cfbstats through 2026-12-29",
+  "[team] Utah 2026: 13 games; matches cfbstats through 2026-12-29",
+  "[team] Wake Forest 2026: 13 games; matches cfbstats through 2026-12-29",
+  "[team] Texas 2026: 14 games; matches cfbstats through 2026-12-29",
+  "[natref] qb: 43 players stored (2 game logs fetched, 41 unchanged)",
+  "[natref] rb: 45 players stored (4 game logs fetched, 41 unchanged)",
+  "[natref] wr: 56 players stored (7 game logs fetched, 49 unchanged)",
   "FAILED sections: none"
  ]
 }
