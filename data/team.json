@@ -2651,12 +2651,138 @@
          "td": 0
         }
        ]
+      },
+      {
+       "event": "401874320",
+       "date": "2027-01-01",
+       "opp": "Iowa",
+       "opp_id": "2294",
+       "site": "N",
+       "pf": 34,
+       "pa": 21,
+       "result": "W 34-21",
+       "total_yds": 476,
+       "rush_yds": 165,
+       "pass_yds": 311,
+       "to_lost": 3,
+       "to_gained": 1,
+       "third_conv": 5,
+       "third_att": 12,
+       "rush": [
+        {
+         "id": "5189515",
+         "name": "Nolan James Jr.",
+         "n": 23,
+         "yds": 115,
+         "td": 0
+        },
+        {
+         "id": "5159087",
+         "name": "Jonaz Walton",
+         "n": 10,
+         "yds": 55,
+         "td": 1
+        },
+        {
+         "id": "5210543",
+         "name": "Ian Premer",
+         "n": 1,
+         "yds": 9,
+         "td": 0
+        },
+        {
+         "id": "5150424",
+         "name": "Jordan Faison",
+         "n": 1,
+         "yds": 3,
+         "td": 0
+        },
+        {
+         "id": "5079369",
+         "name": "CJ Carr",
+         "n": 6,
+         "yds": -15,
+         "td": 0
+        }
+       ],
+       "rec": [
+        {
+         "id": "5150424",
+         "name": "Jordan Faison",
+         "n": 8,
+         "yds": 133,
+         "td": 0
+        },
+        {
+         "id": "5079475",
+         "name": "Micah Gilbert",
+         "n": 3,
+         "yds": 69,
+         "td": 0
+        },
+        {
+         "id": "4870768",
+         "name": "Jaden Greathouse",
+         "n": 6,
+         "yds": 52,
+         "td": 1
+        },
+        {
+         "id": "5198104",
+         "name": "Elijah Burress",
+         "n": 2,
+         "yds": 13,
+         "td": 1
+        },
+        {
+         "id": "5218514",
+         "name": "Jack Larsen",
+         "n": 3,
+         "yds": 13,
+         "td": 0
+        },
+        {
+         "id": "5189515",
+         "name": "Nolan James Jr.",
+         "n": 2,
+         "yds": 12,
+         "td": 0
+        },
+        {
+         "id": "5159087",
+         "name": "Jonaz Walton",
+         "n": 1,
+         "yds": 6,
+         "td": 0
+        },
+        {
+         "id": "5079742",
+         "name": "Aneyas Williams",
+         "n": 2,
+         "yds": 6,
+         "td": 0
+        },
+        {
+         "id": "5210543",
+         "name": "Ian Premer",
+         "n": 1,
+         "yds": 4,
+         "td": 0
+        },
+        {
+         "id": "4870733",
+         "name": "Cooper Flanagan",
+         "n": 1,
+         "yds": 3,
+         "td": 1
+        }
+       ]
       }
      ],
      "complete": false,
-     "retrieved_at": "2026-12-31T01:18+00:00",
-     "check": "cfbstats season totals matched through 2026-12-29",
-     "cfbstats_url": "https://cfbstats.com/2026/team/513/index.html"
+     "retrieved_at": "2027-01-02T00:57+00:00",
+     "check": "not cross-checked yet: cfbstats has 12 games through 2026-12-31, ESPN 13",
+     "cfbstats_url": null
     },
     "2024": {
      "games": [
@@ -4783,12 +4909,29 @@
        "to_gained": 2,
        "third_conv": 6,
        "third_att": 14
+      },
+      {
+       "event": "401874342",
+       "date": "2027-01-01",
+       "opp": "BYU",
+       "opp_id": "252",
+       "site": "N",
+       "pf": 31,
+       "pa": 15,
+       "result": "W 31-15",
+       "total_yds": 369,
+       "rush_yds": 202,
+       "pass_yds": 167,
+       "to_lost": 1,
+       "to_gained": 2,
+       "third_conv": 7,
+       "third_att": 12
       }
      ],
      "complete": false,
-     "retrieved_at": "2026-12-31T01:18+00:00",
-     "check": "cfbstats season totals matched through 2026-12-29",
-     "cfbstats_url": "https://cfbstats.com/2026/team/257/index.html"
+     "retrieved_at": "2027-01-02T00:57+00:00",
+     "check": "not cross-checked yet: cfbstats has 13 games through 2026-12-31, ESPN 14",
+     "cfbstats_url": null
     }
    }
   },
@@ -5017,11 +5160,28 @@
        "to_gained": 0,
        "third_conv": 6,
        "third_att": 15
+      },
+      {
+       "event": "401874299",
+       "date": "2026-12-30",
+       "opp": "Miami",
+       "opp_id": "2390",
+       "site": "N",
+       "pf": 35,
+       "pa": 18,
+       "result": "W 35-18",
+       "total_yds": 392,
+       "rush_yds": 212,
+       "pass_yds": 180,
+       "to_lost": 1,
+       "to_gained": 1,
+       "third_conv": 6,
+       "third_att": 12
       }
      ],
      "complete": false,
-     "retrieved_at": "2026-12-31T01:18+00:00",
-     "check": "cfbstats season totals matched through 2026-12-29, except turnovers gained 19 in ESPN box scores vs 20 on cfbstats",
+     "retrieved_at": "2027-01-02T00:57+00:00",
+     "check": "cfbstats season totals matched through 2026-12-31, except turnovers gained 20 in ESPN box scores vs 21 on cfbstats",
      "cfbstats_url": "https://cfbstats.com/2026/team/732/index.html"
     }
    }
@@ -5271,8 +5431,8 @@
       }
      ],
      "complete": false,
-     "retrieved_at": "2026-12-31T01:18+00:00",
-     "check": "cfbstats season totals matched through 2026-12-29",
+     "retrieved_at": "2027-01-02T00:57+00:00",
+     "check": "cfbstats season totals matched through 2026-12-31",
      "cfbstats_url": "https://cfbstats.com/2026/team/703/index.html"
     }
    }
@@ -5505,8 +5665,8 @@
       }
      ],
      "complete": false,
-     "retrieved_at": "2026-12-31T01:18+00:00",
-     "check": "cfbstats season totals matched through 2026-12-29",
+     "retrieved_at": "2027-01-02T00:57+00:00",
+     "check": "cfbstats season totals matched through 2026-12-31",
      "cfbstats_url": "https://cfbstats.com/2026/team/749/index.html"
     }
    }
@@ -5566,6 +5726,6 @@
    }
   ],
   "source_url": "https://www.espn.com/college-football/rankings",
-  "retrieved_at": "2026-12-31T01:18+00:00"
+  "retrieved_at": "2027-01-02T00:57+00:00"
  }
 }

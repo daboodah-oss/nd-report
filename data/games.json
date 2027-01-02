@@ -1,13 +1,6 @@
 {
  "schema_version": 1,
- "next_game": {
-  "date": "2027-01-01",
-  "opp": "Iowa",
-  "site": "N",
-  "source_url": "https://cfbstats.com/2026/team/513/index.html",
-  "kickoff": "2027-01-01T12:00-05:00",
-  "tv": "TNT"
- },
+ "next_game": null,
  "opp_pass_defense": {
   "method": "Opponent's national rank in passing yards allowed per game (cfbstats.com, FBS). 2025 opponents use final 2025 ranks. 2026 opponents use the current 2026 rank, which moves every week.",
   "2024": {
@@ -50,18 +43,18 @@
    "source_url": "https://cfbstats.com/2025/leader/national/team/defense/split01/category02/sort01.html"
   },
   "2026": {
-   "through": "2026-12-29",
+   "through": "2026-12-31",
    "ranks": {
     "Wisconsin": 16,
     "Rice": 29,
     "Michigan State": 50,
-    "Purdue": 109,
-    "North Carolina": 89,
+    "Purdue": 106,
+    "North Carolina": 88,
     "Stanford": 131,
     "BYU": 32,
-    "Navy": 105,
+    "Navy": 104,
     "Boston College": 100,
-    "SMU": 91,
+    "SMU": 87,
     "Syracuse": 75,
     "Iowa": 51
    },
@@ -773,8 +766,25 @@
     "rush_yds": 13,
     "rush_td": 1,
     "sacks": 0
+   },
+   {
+    "date": "2027-01-01",
+    "espn_event": "401874320",
+    "opp": "Iowa",
+    "site": "N",
+    "level": "FBS",
+    "result": "W 34-21",
+    "cmp": 29,
+    "att": 37,
+    "yds": 311,
+    "td": 3,
+    "int": 1,
+    "rush_att": 6,
+    "rush_yds": -15,
+    "rush_td": 0,
+    "sacks": 1
    }
   ],
-  "retrieved_at": "2026-11-29T00:51+00:00"
+  "retrieved_at": "2027-01-02T00:57+00:00"
  }
 }

@@ -1,7 +1,7 @@
 {
  "rb": {
   "latest": {
-   "data_through": "2026-12-29",
+   "data_through": "2026-12-31",
    "boards": {
     "yds": {
      "label": "Rushing yards",
@@ -46,12 +46,12 @@
      ],
      "players": {
       "Jonaz Walton": {
-       "rank": 83,
+       "rank": 84,
        "value": 739.0,
        "g": 11
       },
       "Nolan James, Jr.": {
-       "rank": 63,
+       "rank": 66,
        "value": 787.0,
        "g": 12
       }
@@ -128,7 +128,7 @@
      ],
      "players": {
       "Nolan James, Jr.": {
-       "rank": 24,
+       "rank": 26,
        "value": 12.0,
        "g": 12
       }
@@ -182,7 +182,7 @@
        "g": 11
       },
       "Nolan James, Jr.": {
-       "rank": 92,
+       "rank": 95,
        "value": 5.43,
        "g": 12
       }
@@ -231,12 +231,12 @@
      ],
      "players": {
       "Jonaz Walton": {
-       "rank": 66,
+       "rank": 68,
        "value": 67.18,
        "g": 11
       },
       "Nolan James, Jr.": {
-       "rank": 69,
+       "rank": 71,
        "value": 65.58,
        "g": 12
       }
@@ -247,7 +247,7 @@
     "Jonaz Walton",
     "Nolan James, Jr."
    ],
-   "retrieved_at": "2026-12-31T01:19+00:00"
+   "retrieved_at": "2027-01-02T00:58+00:00"
   },
   "rank_history": [
    {
@@ -438,19 +438,19 @@
     }
    },
    {
-    "through": "2026-12-29",
+    "through": "2026-12-31",
     "ranks": {
      "Jonaz Walton": {
-      "yds": 83,
+      "yds": 84,
       "td": null,
       "ypc": 23,
-      "ypg": 66
+      "ypg": 68
      },
      "Nolan James, Jr.": {
-      "yds": 63,
-      "td": 24,
-      "ypc": 92,
-      "ypg": 69
+      "yds": 66,
+      "td": 26,
+      "ypc": 95,
+      "ypg": 71
      }
     }
    }
@@ -458,7 +458,7 @@
  },
  "wr": {
   "latest": {
-   "data_through": "2026-12-29",
+   "data_through": "2026-12-31",
    "boards": {
     "rec": {
      "label": "Receptions",
@@ -469,8 +469,8 @@
        "rank": 1,
        "name": "Malachi Toney",
        "team": "Miami",
-       "g": 10,
-       "value": 101.0
+       "g": 11,
+       "value": 107.0
       },
       {
        "rank": 2,
@@ -481,20 +481,27 @@
       },
       {
        "rank": 3,
+       "name": "Gavin Freeman",
+       "team": "Baylor",
+       "g": 13,
+       "value": 95.0
+      },
+      {
+       "rank": 4,
        "name": "Jeremiah Smith",
        "team": "Ohio State",
        "g": 12,
        "value": 94.0
       },
       {
-       "rank": 4,
+       "rank": 5,
        "name": "Easton Messer",
        "team": "FAU",
        "g": 12,
        "value": 92.0
       },
       {
-       "rank": 4,
+       "rank": 5,
        "name": "DeAree Rogers",
        "team": "N Illinois",
        "g": 12,
@@ -503,7 +510,7 @@
      ],
      "players": {
       "Jordan Faison": {
-       "rank": 55,
+       "rank": 60,
        "value": 62.0,
        "g": 12
       }
@@ -552,7 +559,7 @@
      ],
      "players": {
       "Jordan Faison": {
-       "rank": 55,
+       "rank": 59,
        "value": 836.0,
        "g": 12
       }
@@ -606,7 +613,7 @@
        "g": 12
       },
       "Micah Gilbert": {
-       "rank": 67,
+       "rank": 68,
        "value": 6.0,
        "g": 12
       }
@@ -655,7 +662,7 @@
      ],
      "players": {
       "Micah Gilbert": {
-       "rank": 50,
+       "rank": 49,
        "value": 16.19,
        "g": 12
       }
@@ -720,7 +727,7 @@
     "Jordan Faison",
     "Micah Gilbert"
    ],
-   "retrieved_at": "2026-12-31T01:19+00:00"
+   "retrieved_at": "2027-01-02T00:58+00:00"
   },
   "rank_history": [
    {
@@ -933,11 +940,11 @@
     }
    },
    {
-    "through": "2026-12-29",
+    "through": "2026-12-31",
     "ranks": {
      "Jordan Faison": {
-      "rec": 55,
-      "yds": 55,
+      "rec": 60,
+      "yds": 59,
       "td": 33,
       "ypr": null,
       "ypg": 50
@@ -945,8 +952,8 @@
      "Micah Gilbert": {
       "rec": null,
       "yds": null,
-      "td": 67,
-      "ypr": 50,
+      "td": 68,
+      "ypr": 49,
       "ypg": 95
      }
     }
